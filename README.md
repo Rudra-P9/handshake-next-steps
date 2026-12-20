@@ -1,5 +1,7 @@
 # Handshake Next Steps
 
+[![CI](https://github.com/Rudra-P9/handshake-next-steps/actions/workflows/ci.yml/badge.svg)](https://github.com/Rudra-P9/handshake-next-steps/actions/workflows/ci.yml)
+
 **Know where you stand. Know what comes next.**
 
 A working product engineering prototype extending Handshake's student-side job **Tracker** with actionable application management, explainable task prioritization, reminders, private notes, and an interactive application overview.
@@ -14,7 +16,7 @@ Students tracking dozens of internship applications on Handshake can see *what* 
 
 ## Demo
 
-- **Live Deployment:** _Pending deployment approval (Vercel-compatible static build)_
+- **Live Deployment:** https://handshake-next-steps.vercel.app
 
 ## Features
 
